@@ -1,0 +1,14 @@
+diff --git a/node_modules/astro/package.json b/node_modules/astro/package.json
+index d3c1a0e..99f705c 100644
+--- a/node_modules/astro/package.json
++++ b/node_modules/astro/package.json
+@@ -70,7 +70,8 @@
+     "./zod": "./dist/zod.js",
+     "./errors": "./dist/core/errors/userError.js",
+     "./middleware": "./dist/core/middleware/index.js",
+-    "./virtual-modules/*": "./dist/virtual-modules/*"
++    "./virtual-modules/*": "./dist/virtual-modules/*",
++    "./internal/vite-plugin-astro-preview": "./dist/core/preview/vite-plugin-astro-preview.js"
+   },
+   "bin": {
+     "astro": "astro.js"
